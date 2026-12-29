@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import './navbar.scss';
 import Image from "next/image";
 import Link from "next/link";
-import { faBars, faBlog, faClose, faPencil, faQuestionCircle, faSquareArrowUpRight, faUser } from '@fortawesome/free-solid-svg-icons';
+import { faBars, faBriefcase, faClose, faPencil, faQuestionCircle, faSquareArrowUpRight, faUser } from '@fortawesome/free-solid-svg-icons';
 import { useState } from 'react';
 import { usePathname } from "next/navigation";
 import { faGithub, faInstagram, faLinkedin } from '@fortawesome/free-brands-svg-icons';
@@ -44,7 +44,7 @@ const Navbar: React.FC = () => {
             <div className="colLeft">
               <Link href="/">
                 <div className="logo">
-                  <Image src="/wanda-azhar.jpg" alt="Wanda Azhar" width={500} height={500} />
+                  <span aria-hidden="true">WA</span>
                 </div>
                 <div className="name">
                   <p>Wanda Azhar</p>
@@ -56,7 +56,7 @@ const Navbar: React.FC = () => {
                 <FontAwesomeIcon icon={faClose} className={`iconClose ${on ? 'on' : ''}`} onClick={handleNavbar} />
                 <Link href="/" className={`link ${pathname === '/' ? 'on' : ''}`} onClick={handleClickMenu}><FontAwesomeIcon icon={faUser} className="icon" /> Profile</Link>
                 <Link href="/my-works" className={`link ${pathname === '/my-works' ? 'on' : ''}`} onClick={handleClickMenu} ><FontAwesomeIcon icon={faPencil} className="icon" /> My Works</Link>
-                <Link href="/my-blog" className={`link ${pathname === '/my-blog' ? 'on' : ''}`} onClick={handleClickMenu}><FontAwesomeIcon icon={faBlog} className="icon" /> Blogs</Link>
+                <Link href="/services" className={`link ${pathname === '/services' ? 'on' : ''}`} onClick={handleClickMenu}><FontAwesomeIcon icon={faBriefcase} className="icon" /> Services</Link>
                 <Link href="https://www.linkedin.com/in/wanda-azhar/" target='_blank' rel="noopener noreferrer" className="link" onClick={handleClickMenu}><FontAwesomeIcon icon={faLinkedin} className="icon" /> LinkedIn</Link>
                 <Link href="https://instagram.com/wanda_azharr/" target="_blank" rel="noopener noreferrer" className="link" onClick={handleClickMenu}><FontAwesomeIcon icon={faInstagram} className="icon" /> Instagram</Link>
                 <Link href="/faq" className={`link ${pathname === '/faq' ? 'on' : ''}`} onClick={handleClickMenu}><FontAwesomeIcon icon={faQuestionCircle} className="icon" /> Faq</Link>

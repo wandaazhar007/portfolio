@@ -1,11 +1,17 @@
+import { useEffect } from 'react';
 import Image from 'next/image';
 import './modalPhoto.scss';
 
+const LOADING_DURATION_MS = 800;
+
 const ModalPhoto = ({ openModal, closeModal, isLoading, setIsLoading }: any) => {
 
-  setTimeout(() => {
-    setIsLoading(false);
-  }, 3000);
+  useEffect(() => {
+    if (!openModal || !isLoading) return;
+
+    const timer = setTimeout(() => setIsLoading(false), LOADING_DURATION_MS);
+    return () => clearTimeout(timer);
+  }, [openModal, isLoading, setIsLoading]);
 
   if (!openModal) return null
   return (

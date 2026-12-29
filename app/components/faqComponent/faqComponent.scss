@@ -167,6 +167,18 @@
 
               }
 
+              .answerLinks {
+                display: flex;
+                flex-wrap: wrap;
+                gap: .5rem 2rem;
+                margin-top: .5rem;
+
+                a {
+                  font-weight: 700;
+                  color: #005bb0;
+                }
+              }
+
               .bold {
                 font-weight: bold;
                 color: $colorOldDrab;

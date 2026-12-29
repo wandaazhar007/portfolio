@@ -1,0 +1,269 @@
+@use '../../styles/responsive.scss' as *;
+@use '../../styles/variable.scss' as *;
+
+.services {
+  margin-top: 11rem;
+  margin-bottom: 5rem;
+  color: $colorOldGrey;
+
+  h1,
+  h2 {
+    font-family: 'Fira Sans', sans-serif;
+    color: $colorDrab;
+    text-wrap: balance;
+  }
+
+  h2 {
+    font-size: 2.8rem;
+    line-height: 3.4rem;
+  }
+
+  p,
+  li,
+  dd {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  a:focus-visible {
+    outline: .3rem solid $colorOrange;
+    outline-offset: .3rem;
+  }
+}
+
+.icon {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 5rem;
+  align-items: end;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  h1 {
+    font-size: 4.8rem;
+    line-height: 5.2rem;
+
+    @include tablet {
+      font-size: 3.8rem;
+      line-height: 4.2rem;
+    }
+  }
+}
+
+.introText p {
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  margin-bottom: 2rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.3rem 2rem;
+  border-radius: 1rem;
+  border: .2rem solid $colorOldDrab;
+  font-size: 1.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color .2s, color .2s;
+
+  @include phone {
+    flex: 1 1 100%;
+  }
+}
+
+.primaryButton {
+  background-color: $colorOldDrab;
+  color: $colorSnow;
+
+  &:hover {
+    background-color: $colorDrab;
+  }
+}
+
+.secondaryButton {
+  background-color: $colorSnow;
+  color: $colorOldDrab;
+
+  &:hover {
+    background-color: #D0DBE2;
+  }
+}
+
+.section {
+  margin-top: 8rem;
+
+  @include tablet {
+    margin-top: 6rem;
+  }
+}
+
+.serviceGrid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.serviceCard {
+  padding: 3rem;
+  border-radius: 1rem;
+  background-color: #E8E5E0;
+  color: #4d555b;
+
+  &:nth-child(4n + 1),
+  &:nth-child(4n) {
+    background-color: #D0DBE2;
+  }
+
+  @include phone {
+    padding: 2.4rem 2rem;
+  }
+
+  h3 {
+    font-size: 2rem;
+    line-height: 2.6rem;
+    color: $colorOldDrab;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    margin-top: 1.5rem;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $colorOldDrab;
+  }
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.projectImage {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 .2rem 1.6rem rgba(49, 71, 85, .25);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.projectText {
+  p {
+    margin: 1.5rem 0;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  li {
+    margin-bottom: .5rem;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: .8rem;
+    margin-right: 2.5rem;
+    padding: .6rem 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #005bb0;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.workingStyle {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3rem 5rem;
+
+  @include tablet {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  dt {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: $colorOldDrab;
+    margin-bottom: .5rem;
+  }
+
+  dd {
+    max-width: 58rem;
+  }
+}
+
+.contact {
+  margin-top: 8rem;
+  padding: 4rem;
+  border-radius: 1rem;
+  background-color: #D7DECB;
+  color: #4d555b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+
+  @include miniDesktop {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  @include phone {
+    padding: 2.4rem 2rem;
+  }
+
+  h2 {
+    margin-bottom: .8rem;
+  }
+}

@@ -3,7 +3,7 @@ import './biodata.scss';
 import Image from 'next/image';
 import './biodata.scss';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCarOn, faCircleCheck, faCircleExclamation, faEnvelope, faMapLocation, faPhone, faUser } from '@fortawesome/free-solid-svg-icons';
+import { faEnvelope, faMapLocation, faPhone, faUser } from '@fortawesome/free-solid-svg-icons';
 import { motion } from 'framer-motion';
 import { useState } from 'react';
 import ModalPhoto from '../modalPhoto/ModalPhoto';
@@ -33,7 +33,7 @@ const Biodata = () => {
               </div>
             </div>
             <div className="row">
-              <FontAwesomeIcon icon={faUser} className='icon' /> : Riezka Azhari (Wanda Azhar)
+              <FontAwesomeIcon icon={faUser} className='icon' /> : Wanda Azhar
             </div>
             <div className="row">
               <Link href="tel:+16464671926">
@@ -47,15 +47,6 @@ const Biodata = () => {
             </div>
             <div className="row">
               <FontAwesomeIcon icon={faMapLocation} className='icon' /> : Twin Falls, ID. USA
-            </div>
-            <div className="row">
-              <FontAwesomeIcon icon={faCircleCheck} className='icon' /> : Fully Work Authorized
-            </div>
-            <div className="row">
-              <FontAwesomeIcon icon={faCircleExclamation} className='icon' /> : No Visa Sponsorship Required
-            </div>
-            <div className="row">
-              <FontAwesomeIcon icon={faCarOn} className='icon' /> : Open to Relocation
             </div>
           </motion.div>
         </div>

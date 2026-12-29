@@ -11,13 +11,14 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    default: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
     template: "%s | Wanda Azhar",
   },
   description:
-    "Wanda Azhar is a WordPress developer and web designer in Twin Falls, Idaho, building fast, SEO-ready websites with WordPress, Next.js, and AI-assisted workflows.",
+    "Wanda Azhar is a web designer and Google Ads specialist in Twin Falls, Idaho, helping Magic Valley businesses with websites, SEO, and Google Business Profile.",
   keywords: [
-    "WordPress Developer in Twin Falls, Idaho",
+    "Google Ads Specialist in Twin Falls, Idaho",
+    "Google Business Profile management in Magic Valley",
     "Web Designer in Twin Falls, Idaho",
     "Web Developer in Twin Falls, Idaho, United States",
     "AI-assisted web development",
@@ -31,9 +32,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    title: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
     description:
-      "Explore the portfolio of Wanda Azhar, a WordPress developer and web designer in Twin Falls, Idaho, showcasing projects, experience, and technical blog resources.",
+      "Websites, SEO, Google Ads, and Google Business Profile management for Magic Valley businesses, by Wanda Azhar in Twin Falls, Idaho.",
     url: siteUrl,
     siteName: "Wanda Azhar Portfolio",
     locale: "en_US",
@@ -41,9 +42,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    title: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
     description:
-      "Explore the portfolio of Wanda Azhar, a WordPress developer and web designer in Twin Falls, Idaho, showcasing projects, experience, and technical blog resources.",
+      "Websites, SEO, Google Ads, and Google Business Profile management for Magic Valley businesses, by Wanda Azhar in Twin Falls, Idaho.",
   },
   robots: {
     index: true,
@@ -57,10 +58,12 @@ const personJsonLd = {
   name: "Wanda Azhar",
   url: siteUrl,
   image: `${siteUrl}/wanda-azhar.jpg`,
-  jobTitle: "WordPress Developer & Web Designer",
+  jobTitle: "Web Designer & Google Ads Specialist",
   description:
-    "WordPress developer and web designer in Twin Falls, Idaho, United States, building fast, SEO-ready websites with WordPress, Next.js, and AI-assisted workflows.",
+    "Web designer and Google Ads specialist in Twin Falls, Idaho, helping Magic Valley businesses with websites, SEO, and Google Business Profile.",
   knowsAbout: [
+    "Google Ads",
+    "Google Business Profile",
     "WordPress",
     "Web Design",
     "PHP",

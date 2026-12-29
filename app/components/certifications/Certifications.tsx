@@ -25,7 +25,7 @@ const Certifications: React.FC = () => {
             <li>UI/UX Web Design (2021)</li>
           </ul> */}
           <hr />
-          <h2><Link href="https://online.umich.edu" target="_blank" rel="noopener noreferrer">University of Michigan <FontAwesomeIcon icon={faArrowUpRightFromSquare} className='icon' /></Link></h2>
+          <h2><Link href="https://umich.edu/" target="_blank" rel="noopener noreferrer">University of Michigan <FontAwesomeIcon icon={faArrowUpRightFromSquare} className='icon' /></Link></h2>
           <ul>
             <li><Link href="https://coursera.org/share/7ed906e9a2caa104eff295594f6a6180" target="_blank" rel="noopener noreferrer">Web Design for Everybody <FontAwesomeIcon icon={faArrowUpRightFromSquare} className='icon' /></Link></li>
             <li><Link href="https://coursera.org/share/09e31a65562b56a318db5b2b71087e03" target="_blank" rel="noopener noreferrer">Advanced Styling with Responsive Design <FontAwesomeIcon icon={faArrowUpRightFromSquare} className='icon' /></Link></li>

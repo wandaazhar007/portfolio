@@ -9,25 +9,25 @@ import HeadlineTwo from "./components/headlineTwo/HeadlineTwo";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    absolute: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
   },
   description:
-    "Wanda Azhar is a WordPress developer and web designer in Twin Falls, Idaho, creating fast, SEO-ready websites and web applications for businesses, using WordPress, Next.js, and AI-assisted workflows.",
+    "Wanda Azhar is a web designer and Google Ads specialist in Twin Falls, Idaho, helping Magic Valley businesses with websites, SEO, and Google Business Profile.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     ...baseOpenGraph,
-    title: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    title: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
     description:
-      "Explore projects, experience, and technical expertise from Wanda Azhar, a WordPress developer and web designer in Twin Falls, Idaho.",
+      "Websites, SEO, Google Ads, and Google Business Profile management for Magic Valley businesses, by Wanda Azhar in Twin Falls, Idaho.",
     url: "/",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wanda Azhar | WordPress Developer & Web Designer in Twin Falls, Idaho",
+    title: "Wanda Azhar | Web Designer & Google Ads Specialist in Twin Falls, Idaho",
     description:
-      "Explore projects, experience, and technical expertise from Wanda Azhar, a WordPress developer and web designer in Twin Falls, Idaho.",
+      "Websites, SEO, Google Ads, and Google Business Profile management for Magic Valley businesses, by Wanda Azhar in Twin Falls, Idaho.",
   },
 };
 

@@ -69,11 +69,16 @@
 
   }
 
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
   button {
     font-size: 1.6rem;
     // width: 25rem;
     padding: 1.2rem 1.8rem;
-    border: transparent;
     border-radius: 1rem;
     cursor: pointer;
     display: flex;
@@ -81,6 +86,7 @@
     justify-content: center;
     align-items: center;
     background-color: $colorOldDrab;
+    border: .2rem solid $colorOldDrab;
 
 
     .icon {
@@ -93,6 +99,14 @@
       letter-spacing: .1rem;
       font-size: 1.6rem;
       color: #fff;
+    }
+
+    &.secondary {
+      background-color: $colorSnow;
+
+      span {
+        color: $colorOldDrab;
+      }
     }
   }
 }

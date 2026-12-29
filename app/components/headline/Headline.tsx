@@ -2,7 +2,7 @@
 import './headline.scss';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { motion } from 'framer-motion';
-import { faStar } from '@fortawesome/free-solid-svg-icons';
+import { faPhone, faStar } from '@fortawesome/free-solid-svg-icons';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 
@@ -11,7 +11,6 @@ const Lottie = dynamic(() => import('lottie-react'), {
   ssr: false,
 });
 import animation_hi4 from "../../../public/animation_hi4.json";
-import { faLinkedinIn } from '@fortawesome/free-brands-svg-icons';
 
 const Headline: React.FC = () => {
   return (
@@ -36,7 +35,7 @@ const Headline: React.FC = () => {
           scale: [0, 1.2, 1],
           rotate: [0, -3, 0]
         }}
-      >WordPress Developer & Web Designer in Twin Falls, Idaho
+      >Web Designer & Google Ads Specialist in Twin Falls, Idaho
       </motion.h1>
       <motion.p
         initial={{ opacity: 0, scale: 1, x: -100 }}
@@ -44,7 +43,7 @@ const Headline: React.FC = () => {
         transition={{ duration: 1 }}
       >
         {/* As a professional web developer, I bring innovation to the forefront. Beyond building websites, I design interactive spaces that stimulate curiosity and evoke emotions */}
-        I design and build fast, SEO-ready websites, from WordPress sites to modern Next.js apps. AI tools like Claude Code and ChatGPT help me move faster, and I personally review and own the quality of everything I ship.
+        I design and build fast, SEO-ready websites, from WordPress sites to modern Next.js apps, and help local businesses get found through Google Ads and Google Business Profile. AI tools like Claude Code and ChatGPT help me move faster, and I personally review and own the quality of everything I ship.
       </motion.p>
       <motion.div
         initial={{ opacity: 0, scale: 1, y: 100 }}
@@ -60,17 +59,30 @@ const Headline: React.FC = () => {
         </div>
         <span>Rated 5 stars on Fiverr</span>
       </motion.div>
-      <Link href="https://www.linkedin.com/in/wanda-azhar/" target="_blank" rel="noopener noreferrer">
-        <motion.button
-          animate={{
-            scale: [0, 1.2, 1],
-            rotate: [0, -3, 0]
-          }}
-        >
-          <FontAwesomeIcon icon={faLinkedinIn} className="icon" />
-          <span>LinkedIn Profile</span>
-        </motion.button>
-      </Link>
+      <div className="actions">
+        <Link href="tel:+16464671926">
+          <motion.button
+            animate={{
+              scale: [0, 1.2, 1],
+              rotate: [0, -3, 0]
+            }}
+          >
+            <FontAwesomeIcon icon={faPhone} className="icon" />
+            <span>Let&apos;s Talk</span>
+          </motion.button>
+        </Link>
+        <Link href="/services">
+          <motion.button
+            className="secondary"
+            animate={{
+              scale: [0, 1.2, 1],
+              rotate: [0, -3, 0]
+            }}
+          >
+            <span>View My Services</span>
+          </motion.button>
+        </Link>
+      </div>
     </div>
   );
 }
